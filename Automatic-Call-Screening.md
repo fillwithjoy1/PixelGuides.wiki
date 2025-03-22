@@ -26,7 +26,7 @@ TODO: Sort by optional
 Ready? Let's go!
 
 # Steps
-1. Open GMS Flags. If you see the screenshot below, continue. Otherwise, go to step (TODO)
+1. Open GMS Flags. If you see the screenshot below, continue. Otherwise, go to [this step](#become-a-us-sim-card)
 ![img.png](Automatic%20Call%20Screening/version_number_2.png)
 
 ### Installing an older version of Google Play Services
@@ -38,7 +38,7 @@ with a few key differences
 Before we continue, let's explain why we are downgrading GMS (Google Play Services/Google Mobile Services). As you'll
 note in the screenshot, Google has introduced a new schema to stop apps like GMS Flags and GAppsMod from working.
 Therefore, we must downgrade our GMS version to get the old schema back to get automatic call screening working.
-Here's a screenshot to scare you with the new schema. (LINK TODO)
+Here's a screenshot to scare you with the new schema. ([source](https://t.me/gmsflags_chat/1/9099))
 ![img_1.png](Automatic%20Call%20Screening/protobuf_scary.png)
 
 1. Download [Google Play Services v24.38.63](https://www.apkmirror.com/apk/google-inc/google-play-services/google-play-services-24-38-63-release/)
@@ -55,7 +55,8 @@ for Android 11 and below
 
 When you downgrade GMS, the Play Store automatically updates GMS to the latest version. And as you guessed, that brings
 the ugly schema back. There is one way (currently testing) to make Play Store fail to update GMS. And that is to sign
-the APK with your own key. If you want to proceed with this step, continue onto the next step. Otherwise, go to (TODO)
+the APK with your own key. If you want to proceed with this step, continue onto the next step. Otherwise, go to
+[Option B](#option-b-keeping-gmss-apk-signature)
 
 ### Option A:  Overwriting GMS's APK signature
 :information_source: For this next step, you can use anything that you are comfortable with. For me I'm using a Windows
@@ -112,8 +113,9 @@ downsides
 ## Turn on Call Screening
 1. Go to GMS Flags and "Enable Call Screen feature". Set it to your home country, or just select English as is. Confirm
 ![img.png](Automatic%20Call%20Screening/call_screen_country.png)
-:warning: This step will delete all your call recordings inside the Google Dialler app. If you want to save them, go
-to (TODO). And you'll need to fix assisted dialling again
+:warning: This step will delete all your call recordings inside the Google Dialler app. If you want to save them, they
+are saved at "/data/user/0/com.google.android.dialer/files/callrecording" ([source](https://support.google.com/phoneapp/thread/234199032/where-s-stored-call-recordings?hl=en))
+Also you'll need to fix assisted dialling again
 2. Open Google Dialer
 3. Now force stop Google Dialer
 4. Open it again
@@ -126,6 +128,3 @@ to (TODO). And you'll need to fix assisted dialling again
 2. If you've enabled your settings correctly, it should work and you should see something similar to the video below
 
 https://github.com/user-attachments/assets/189f4873-07c1-4ea9-94f2-49249b78580a
-
-CREDITS
-(TODO)
