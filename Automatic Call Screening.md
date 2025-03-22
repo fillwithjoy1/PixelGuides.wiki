@@ -17,7 +17,7 @@ post your problem there.
 
 TODO: ADD VERSION INFO to requirements
 TODO: Sort by optional
-## Prerequisites:
+# Prerequisites:
 - Pixel IMS (link) or CarrierVanityManager
 - App Manager (or any signing tool) (optional) (link)
 - A file manager (Personally I recommend Material File Manager) (link)
@@ -26,7 +26,7 @@ TODO: Sort by optional
 
 Ready? Let's go!
 
-## Steps
+# Steps
 1. Open GMS Flags. If you see the screenshot below, continue. Otherwise go to step (TODO)
 ![img.png](version_number_2.png)
 
