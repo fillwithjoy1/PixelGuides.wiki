@@ -1,9 +1,6 @@
 This guide teaches you how to add the automatic call screening to your Pixel device from unsupported countries 
 [link](https://support.google.com/phoneapp/answer/9118387?hl=en#:~:text=Set%20up%20automatic%20call%20screening%20on%20your%20phone)
 
-TODO: Check if Play Store can upgrade an improperly signed GMS
-FIXME: CarrierVanityName not CarrierVanityManager
-
 For this guide, I'm using a Pixel 6 Pro with Android 14
 
 TODO: SCREENSHOTS, ALL OF THEM
@@ -21,7 +18,7 @@ post your problem there.
 TODO: ADD VERSION INFO to requirements
 TODO: Sort by optional
 # Prerequisites:
-- Pixel IMS (link) or CarrierVanityManager
+- Pixel IMS (link) or CarrierVanityName (link)
 - App Manager (or any signing tool) (optional) (link)
 - A file manager (Personally I recommend Material File Manager) (link)
 - Pixel Xpert (or anything that allows you to bypass signature verification) (link) (optional)
@@ -104,7 +101,7 @@ Great! We are nearly there now
 ## Become a US SIM Card
 1. With Pixel IMS open, go to your primary SIM card > Expert Mode > "sim_country_iso_override_string" > Set it to "us"
 ![img.png](Automatic%20Call%20Screening/pixel_ims_country.png)
-2. For all my CarrierVanityManagers out there, just set the country code to "us"
+2. For all the CarrierVanityName users out there, just set the country code to "us"
 ![img.png](Automatic%20Call%20Screening/carrier_vanity_name_country.jpeg)
 3. Go to Google Dialer > Assisted dialling > Observe your Default home country is set is automatically detected as 
 "United States". If not, you selected the wrong sim, or put the wrong country code
