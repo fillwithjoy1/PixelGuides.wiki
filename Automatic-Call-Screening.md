@@ -1,5 +1,5 @@
-This guide teaches you how to add the automatic call screening to your Pixel device from unsupported countries
-TODO: Link to Automatic Call Screening
+This guide teaches you how to add the automatic call screening to your Pixel device from unsupported countries 
+[link](https://support.google.com/phoneapp/answer/9118387?hl=en#:~:text=Set%20up%20automatic%20call%20screening%20on%20your%20phone)
 
 TODO: Check if Play Store can upgrade an improperly signed GMS
 FIXME: CarrierVanityName not CarrierVanityManager
