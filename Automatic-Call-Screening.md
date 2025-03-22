@@ -130,6 +130,7 @@ to (TODO). And you'll need to fix assisted dialling again
 1. Call yourself with a private line/a number your phone hasn't seen (you can delete all history for a contact/number)
 2. If you've enabled your settings correctly, it should work and you should see something similar to the video below
 
+https://github.com/user-attachments/assets/189f4873-07c1-4ea9-94f2-49249b78580a
 
 CREDITS
 (TODO)
