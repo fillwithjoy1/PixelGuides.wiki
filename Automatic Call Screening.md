@@ -26,14 +26,22 @@ Ready? Let's go!
 
 ## Steps
 1. Open GMS Flags. If you see the screenshot below, continue. Otherwise go to step (TODO)
-![img.png](schema_error.png)
+![img.png](version_number_2.png)
 
 ### Installing an older version of Google Play Services
 **⚠️ Warning ⚠️: This part will clear your Wallet data and Wear OS data**
 
-🔗 Note: This part of the guide rips from this [website](https://telegra.ph/Temporary-fix-for-GMS-FlagsGoogle-Play-Services-Unsupported-Schema-Error-11-24) with a few key differences
+🔗 Note: This part of the guide rips from this [website](https://telegra.ph/Temporary-fix-for-GMS-FlagsGoogle-Play-Services-Unsupported-Schema-Error-11-24)
+with a few key differences
 
-2. Download an older version of Google Play Services
+2. Download [Google Play Services v24.38.63](https://www.apkmirror.com/apk/google-inc/google-play-services/google-play-services-24-38-63-release/)
+for Android 12-15 and [v24.38.34](https://www.apkmirror.com/apk/google-inc/google-play-services/google-play-services-24-38-34-release/)
+for Android 11 and below
+3. To know which package you need to download, go to your app info and find Google Play Services (show system) and
+scroll to the bottom, to find its version number. Keep note of the last few digits, as you'll see in the screenshots
+below
+![img.png](version_number_1.png)
+![img.png](img.png)
 
 CREDITS
 (TODO)
