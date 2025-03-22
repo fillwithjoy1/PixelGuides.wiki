@@ -4,6 +4,10 @@ Welcome to the PixelGuides wiki!
 
 This is a collection of guides I've compiled for anyone with root to follow to enable Pixel features
 
-1. Enable Circle-to-Search [Repo link](https://github.com/fillwithjoy1/circle-to-search)
-TODO: Add GIF
-2. Automatic Call Screening
+Enable Circle-to-Search
+
+[![image.gif](circle_to_search.gif)](https://github.com/fillwithjoy1/circle-to-search)
+
+Automatic Call Screening
+ 
+[![image.gif](automatic_call_screening.gif)](Automatic-Call-Screening.md)
