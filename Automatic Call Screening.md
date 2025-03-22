@@ -2,6 +2,7 @@ This guide teaches you how to add the automatic call screening to your Pixel dev
 TODO: Link to Automatic Call Screening
 
 TODO: Check if Play Store can upgrade an improperly signed GMS
+FIXME: CarrierVanityName not CarrierVanityManager
 
 For this guide, I'm using a Pixel 6 Pro with Android 14
 
@@ -86,6 +87,48 @@ again
 1. Select your APK file and share it to App Manager. You want to "Install"
 2. "Downgrade", and then just wait. This part can take a long time to finish. :timer_clock:
 ![img.png](Automatic%20Call%20Screening/downgrade_prompt.png)
+
+## Hey what's that? 
+![img.png](Automatic%20Call%20Screening/check_google_settings.png)
+This is one of the normal symptoms you will get when downgrading GMS. In addition, your phone will likely freeze/act
+stupid for a few minutes. Just be patient
+1. Restart your device
+
+## Stop GMS's new schema
+To stop GMS from using the new schema, here's what you can do!
+1. Open GMS Flags > Search > "Google Play Services" > "com.google.android.gms.phenotype" > 
+"Database__enable_phixit_schema_version". Turn that OFF
+![img.png](Automatic%20Call%20Screening/disable_that_flag.png)
+
+Great! We are nearly there now
+## Become a US SIM Card
+1. With Pixel IMS open, go to your primary SIM card > Expert Mode > "sim_country_iso_override_string" > Set it to "us"
+![img.png](Automatic%20Call%20Screening/pixel_ims_country.png)
+2. For all my CarrierVanityManagers out there, just set the country code to "us"
+![img.png](Automatic%20Call%20Screening/carrier_vanity_name_country.jpeg)
+3. Go to Google Dialer > Assisted dialling > Observe your Default home country is set is automatically detected as 
+"United States". If not, you selected the wrong sim, or put the wrong country code
+![img.png](Automatic%20Call%20Screening/assisted_dialling.png)
+4. Set your Default home country to your actual home country. If you can't find it, turn off Assisted dialling 
+altogether
+
+## Turn on Call Screening
+1. Go to GMS Flags and "Enable Call Screen feature". Set it to your home country, or just select English as is. Confirm
+![img.png](Automatic%20Call%20Screening/call_screen_country.png)
+:warning: This step will delete all your call recordings inside the Google Dialler app. If you want to save them, go
+to (TODO). And you'll need to fix assisted dialling again
+2. Open Google Dialer
+3. Now force stop Google Dialer
+4. Open it again
+5. Settings > Spam and Call Screen
+![img.png](Automatic%20Call%20Screening/call_screen.png)
+6. Call Screen > See how the Call Screen works
+
+🛜 You'll be stuck on "Activating Call Screen (requires Wi-Fi)" for quite a while. Come back in 10 minutes
+1. Call yourself with a private line/a number your phone hasn't seen (you can delete all history for a contact/number)
+2. If you've enabled your settings correctly, it should work and you should see something similar to the GIF below
+ADD GIF
+
 
 CREDITS
 (TODO)
