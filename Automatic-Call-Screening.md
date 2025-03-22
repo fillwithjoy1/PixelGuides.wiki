@@ -133,5 +133,10 @@ to (TODO). And you'll need to fix assisted dialling again
 ADD GIF
 
 
+https://github.com/user-attachments/assets/f87e4595-270f-4171-be20-f96832f77c38
+
+
+
+
 CREDITS
 (TODO)
