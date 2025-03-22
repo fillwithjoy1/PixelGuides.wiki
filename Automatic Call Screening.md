@@ -3,7 +3,7 @@ TODO: Link to Automatic Call Screening
 
 TODO: Check if Play Store can upgrade an improperly signed GMS
 
-For this guide, I'm using a Pixel 6 Pro with root
+For this guide, I'm using a Pixel 6 Pro with Android 14
 
 TODO: SCREENSHOTS, ALL OF THEM
 
@@ -25,6 +25,7 @@ TODO: Sort by optional
 - A file manager (Personally I recommend Material File Manager) (link)
 - Pixel Xpert (or anything that allows you to bypass signature verification) (link) (optional)
 - GMS Flags (link)
+- LSPosed (link)
 
 Ready? Let's go!
 
@@ -53,14 +54,38 @@ for Android 11 and below
 ![img.png](Automatic%20Call%20Screening/version_number_1.png)
 ![img.png](Automatic%20Call%20Screening/img.png)
 
-information_source: **Before we commence, you'll need to make a decision** 
+## To tweak with GMS signature, or not to?
+:information_source: **Before we commence, you'll need to make a decision** 
 
 When you downgrade GMS, the Play Store automatically updates GMS to the latest version. And as you guessed, that brings
 the ugly schema back. There is one way (currently testing) to make Play Store fail to update GMS. And that is to sign
 the APK with your own key. If you want to proceed with this step, continue onto the next step. Otherwise, go to (TODO)
 
-## Overwriting GMS's APK signature
-1. 
+### Option A:  Overwriting GMS's APK signature
+:information_source: For this next step, you can use anything that you are comfortable with. For me I'm using a Windows
+machine
+1. With the GMS APK, rename the .apk to .zip
+2. Delete the META-INF folder inside the zip. This contains the signature that we want to overwrite. (WinRAR ftw!!!!) 
+3. (Possibly optional) You probably need to extract the zip before deleting the folder. And then zip up that folder 
+again
+4. With the modified GMS zip, rename the .zip to .apk
+5. Open App Manager, and agree to sign your rights away :slightly_smiling_face:
+6. Inside App Manager, go to settings (3 dots) > APK signing > Signing key. If you have not set/generated a signing key
+ go ahead and fill in some nonsense info. Make sure the key expiry date is far into the future. 
+7. For Signature schemes, select all and save
+![img.png](Automatic%20Call%20Screening/signature_schemes.png)
+8. Open Pixel Xpert > Package manager and enable "Bypass package signature check"
+![img.png](Automatic%20Call%20Screening/bypass_signature_on.png)
+9. Select your APK file and share it to App Manager. You want to "Install"
+10. "Downgrade", and "Only Install". This part will take a few minutes for it to complete, so be patient 
+:slightly_smiling_face:
+![img.png](Automatic%20Call%20Screening/downgrade_prompt.png)
+![img.png](Automatic%20Call%20Screening/only_install_prompt.png)
+
+### Option B: Keeping GMS's APK signature
+1. Select your APK file and share it to App Manager. You want to "Install"
+2. "Downgrade", and then just wait. This part can take a long time to finish. :timer_clock:
+![img.png](Automatic%20Call%20Screening/downgrade_prompt.png)
 
 CREDITS
 (TODO)
