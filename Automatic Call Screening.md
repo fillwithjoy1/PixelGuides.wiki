@@ -26,7 +26,7 @@ Ready? Let's go!
 
 ## Steps
 1. Open GMS Flags. If you see the screenshot below, continue. Otherwise go to step (TODO)
-![img.png](img.png)
+![img.png](schema_error.png)
 
 ### Installing an older version of Google Play Services
 **⚠️ Warning ⚠️: This part will clear your Wallet data and Wear OS data**
