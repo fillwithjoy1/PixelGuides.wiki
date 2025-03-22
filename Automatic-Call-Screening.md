@@ -13,15 +13,16 @@ This guide comes with a few compromises that you'll need to note
 As usual with all guides, I'm not responsible if something goes wrong, but feel free to go to the discussions and 
 post your problem there.
 
-TODO: ADD VERSION INFO to requirements
-TODO: Sort by optional
 # Prerequisites:
-- Pixel IMS (link) or CarrierVanityName (link)
-- App Manager (or any signing tool) (optional) (link)
-- A file manager (Personally I recommend Material File Manager) (link)
-- Pixel Xpert (or anything that allows you to bypass signature verification) (link) (optional)
-- GMS Flags (link)
-- LSPosed (link)
+You can also find the APKs used in the GitHub repo
+- GMS Flags ([link](https://t.me/gmsflags_chat), [v1.2.0-beta01](https://github.com/fillwithjoy1/PixelGuides/raw/refs/heads/main/sources/GMS%20Flags%20v1.2.0-beta01.apk))
+- Pixel IMS ([link](https://github.com/kyujin-cho/pixel-volte-patch), [v1.2.8](https://github.com/fillwithjoy1/PixelGuides/raw/refs/heads/main/sources/Pixel%20IMS%20v1.2.8.apk)) OR 
+CarrierVanityName ([link](https://github.com/nullbytepl/CarrierVanityName), [v1.1](https://github.com/fillwithjoy1/PixelGuides/raw/refs/heads/main/sources/CarrierVanityName%20v1.1.apk))
+- App Manager ([link](https://github.com/MuntashirAkon/AppManager), [v4.0.1](https://github.com/fillwithjoy1/PixelGuides/raw/refs/heads/main/sources/AppManager%20v4.0.1.apk))
+- Pixel Xpert (or anything that allows you to bypass signature verification) ([link](https://github.com/siavash79/PixelXpert)
+, [v4.2.0](https://github.com/fillwithjoy1/PixelGuides/raw/refs/heads/main/sources/PixelXpert%20v4.2.0.zip))
+(optional)
+- LSPosed (if you are running Pixel Xpert) ([link](https://github.com/JingMatrix/LSPosed), [v1.10.1](https://github.com/fillwithjoy1/PixelGuides/raw/refs/heads/main/sources/LSPosed%20v1.10.1.zip))
 
 Ready? Let's go!
 
