@@ -111,6 +111,8 @@ Great! We are nearly there now
 ![img.png](Automatic%20Call%20Screening/assisted_dialling.png)
 4. Set your Default home country to your actual home country. If you can't find it, turn off Assisted dialling 
 altogether
+:information_source: Your carrier will automatically add the local country code for you, so there should be no
+downsides
 
 ## Turn on Call Screening
 1. Go to GMS Flags and "Enable Call Screen feature". Set it to your home country, or just select English as is. Confirm
@@ -126,7 +128,8 @@ to (TODO). And you'll need to fix assisted dialling again
 
 🛜 You'll be stuck on "Activating Call Screen (requires Wi-Fi)" for quite a while. Come back in 10 minutes
 1. Call yourself with a private line/a number your phone hasn't seen (you can delete all history for a contact/number)
-2. If you've enabled your settings correctly, it should work and you should see something similar to the GIF below
+2. If you've enabled your settings correctly, it should work and you should see something similar to the video below
+![video.mp4](Automatic%20Call%20Screening/okay.mp4)
 ADD GIF
 
 
