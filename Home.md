@@ -1,6 +1,6 @@
 Welcome to the PixelGuides wiki!
 
-:stop_sign: These guides presume you have root, and work best for Magisk users :stop_sign:
+:stop_sign: These guides presume you have root, and works best for Magisk users :stop_sign:
 
 This is a collection of guides I've compiled for anyone with root to follow to enable Pixel features
 
