@@ -10,4 +10,4 @@ Enable Circle-to-Search
 
 Automatic Call Screening
  
-[![image.gif](automatic_call_screening.gif)](Automatic-Call-Screening.md)
+[![image.gif](automatic_call_screening.gif)](Automatic-Call-Screening)
