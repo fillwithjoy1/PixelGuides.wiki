@@ -129,8 +129,8 @@ to (TODO). And you'll need to fix assisted dialling again
 🛜 You'll be stuck on "Activating Call Screen (requires Wi-Fi)" for quite a while. Come back in 10 minutes
 1. Call yourself with a private line/a number your phone hasn't seen (you can delete all history for a contact/number)
 2. If you've enabled your settings correctly, it should work and you should see something similar to the video below
-![video.mp4](Automatic%20Call%20Screening/okay.mp4)
-ADD GIF
+
+https://github.com/fillwithjoy1/PixelGuides/wiki/Automatic%20Call%20Screening/okay.mp4
 
 
 https://github.com/user-attachments/assets/f87e4595-270f-4171-be20-f96832f77c38
