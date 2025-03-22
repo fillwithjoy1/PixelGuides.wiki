@@ -3,8 +3,6 @@ This guide teaches you how to add the automatic call screening to your Pixel dev
 
 For this guide, I'm using a Pixel 6 Pro with Android 14
 
-TODO: SCREENSHOTS, ALL OF THEM
-
 # ⚠️ Warning ⚠️
 This guide comes with a few compromises that you'll need to note
 1. Your wallet data will be cleared
